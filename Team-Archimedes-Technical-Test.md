@@ -1,0 +1,80 @@
+# Picture the scenario
+Our Product team has identified a need among our customers.
+
+They are unable to filter the data set we provide them very easily. Additionally, they are not able to localise the data.
+
+We need a new API to retrieve the data from an API using API Key authentication and filter it based on the request. The data should be returned in the specified locale based on the request.
+
+# What we expect from you
+* Spend no more than 3 hours on the test
+* We are not expecting you to go above and beyond to complete the test.
+  * If you do not finish, provide us with notes for any outstanding work you would have completed given more time.
+* Use any preferred language(s) and framework(s) of your choice
+  * Be comfortable so you can showcase the best of your abilities
+* Use a git repository
+  * We ask that you make use of more than 1 commit
+  * Send us a link to your private repository (add @resilientplc/development as a collaborator) or send a zipped-up copy of your whole local repository
+* The application should run and all tests should pass.
+* Provide a readme with details on how to build & run the service
+* You will be asked to talk us through your test and the choices you made when tackling it if you pass
+  * Be sure to keep notes to help you remember
+* Build an API that meets our customer's needs based on the provided specification
+* Feel free to ask any further clarification questions
+
+# Your API Specification
+# Desired endpoint
+`HTTP POST`
+`API KEY AUTHENTICATION`  
+The endpoint should be available on port `9007` with the path `/{your-initials}/filtered-data`  
+Eg: `https://localhost:9007/aa/filtered-data`
+
+## Endpoint Authentication
+Expect an `X-API-KEY` header where the value is the requestor's (the customer) API key
+
+We will assume that a production version of your API would have a working authentication layer. For time efficiency in this test, you do not need to verify the API key.
+
+# Request Definition
+Content Type: `application/json`
+| Field Name | Type | Definition | 
+| --- | --- | --- |
+| filter | string. optional. | Filter based on allowed filter types:[none, dodgy-calls] |
+| timezone | string. optional. | Desired timezone for the output time data. Timezone in RFC 822 format. |
+
+# Response Definition
+Content Type: `application/json`
+| Field Name | Type | Definition | 
+| --- | --- | --- |
+| id | string | Identifies the call |
+| startTime | string | The time the call started. Timestamp in RFC 3339 format |
+| endTime | string | The time the call ended. Timestamp in RFC 3339 format. |
+| dodgy | boolean | Indicates if we indicated the call is likely dodgy. |
+| trusted | boolean | Indicates if the customer trusts the call. |
+| score | float. required. | Scores the call on the dodgyness scale. Positive floating point number to 1 decimal place. |
+
+***
+
+# Call Data API Specification
+> This represents an internal API to Smartnumbers.  
+> It provides customer call record data. Customers are authenticated and authorization is deteremined by their API key.  
+> https://archimedes-team-test.smartnumbers-dev.com/call/data-dump  
+> You need to integrate according to this specification
+
+## Endpoint Authentication
+Provide an `X-API-KEY` header with the provided API key as the value
+
+# Request Definition
+Content Type: `application/json`
+| Field Name | Type | Definition | 
+| --- | --- | --- |
+| source | string | Identifies the requestor |
+
+# Response Definition
+Content Type: `application/json`
+| Field Name | Type | Definition | 
+| --- | --- | --- |
+| callId | string | Identifies the call |
+| startTimestamp | string | The time the call started. UTC timestamp in RFC 3339 format |
+| endTimestamp | string | The time the call ended. UTC timestamp in RFC 3339 format. |
+| isDodgy | boolean. optional | Indicates if we indicated the call is likely dodgy. |
+| isTrusted | boolean. optional | Indicates if the customer trusts the call. |
+| preciseScore | float. required. | Scores the call on the dodgyness scale. Positive floating point number to 3 decimal places. |
