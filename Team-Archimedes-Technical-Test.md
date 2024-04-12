@@ -20,6 +20,7 @@ We need a new API to retrieve the data from an API using API Key authentication 
   * Be sure to keep notes to help you remember
 * Build an API that meets our customer's needs based on the provided specification
 * Feel free to ask any further clarification questions
+  * Email: <a href="mailto:archimedes@resilientplc.com" target="_blank">archimedes@resilientplc.com</a>
 
 # Your API Specification
 # Desired endpoint
