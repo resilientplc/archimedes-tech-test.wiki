@@ -50,7 +50,7 @@ Content Type: `application/json`
 | endTime | string | The time the call ended. Timestamp in RFC 3339 format. |
 | dodgy | boolean | Indicates if we indicated the call is likely dodgy. |
 | trusted | boolean | Indicates if the customer trusts the call. |
-| score | float. required. | Scores the call on the dodgyness scale. Positive floating point number to 1 decimal place. |
+| score | float | Scores the call on the dodgyness scale. Positive floating point number to 1 decimal place. |
 
 ***
 
@@ -78,4 +78,4 @@ Content Type: `application/json`
 | endTimestamp | string | The time the call ended. UTC timestamp in RFC 3339 format. |
 | isDodgy | boolean. optional | Indicates if we indicated the call is likely dodgy. |
 | isTrusted | boolean. optional | Indicates if the customer trusts the call. |
-| preciseScore | float. required. | Scores the call on the dodgyness scale. Positive floating point number to 3 decimal places. |
+| preciseScore | float | Scores the call on the dodgyness scale. Positive floating point number to 3 decimal places. |
