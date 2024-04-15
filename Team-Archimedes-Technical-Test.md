@@ -42,7 +42,8 @@ Content Type: `application/json`
 | timezone | string. optional. | Desired timezone for the output time data. Timezone in RFC 822 format. |
 
 # Response Definition
-Content Type: `application/json`
+Content Type: `application/json`   
+Returned as an array containing the following structure  
 | Field Name | Type | Definition | 
 | --- | --- | --- |
 | id | string | Identifies the call |
@@ -71,7 +72,8 @@ Content Type: `application/json`
 
 # Response Definition
 Relevant for 200 HTTP responses   
-Content Type: `application/json`
+Content Type: `application/json`  
+Returned as an array containing the following structure  
 | Field Name | Type | Definition | 
 | --- | --- | --- |
 | callId | string | Identifies the call |
