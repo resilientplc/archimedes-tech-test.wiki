@@ -32,7 +32,11 @@ Eg: `https://localhost:9007/aa/filtered-data`
 ## Endpoint Authentication
 Expect an `X-API-KEY` header where the value is the requestor's (the customer) API key
 
-We will assume that a production version of your API would have a working authentication layer. For time efficiency in this test, you do not need to verify the API key.
+We will assume that a production version of your API would have a working authentication layer. For time efficiency in this test, you do not need to verify the API key.  
+
+## Testing 
+* Use your initials (lowercase and no punctuation), the current year (4 digits) and current month (2 digits) as your API key.  
+* We will use the same key when testing your application so be sure to provide us with the key you used.  
 
 # Request Definition
 Content Type: `application/json`
