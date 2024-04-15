@@ -58,7 +58,7 @@ Returned as an array containing the following structure
 # Call Data API Specification
 > This represents an internal API to Smartnumbers.  
 > It provides customer call record data. Customers are authenticated and authorization is deteremined by their API key.  
-> https://archimedes-team-test.smartnumbers-dev.com/call/data-dump  
+> https://archimedes-team-test.smartnumbers-dev.com/call/data  
 > You need to integrate according to this specification
 
 ## Endpoint Authentication
