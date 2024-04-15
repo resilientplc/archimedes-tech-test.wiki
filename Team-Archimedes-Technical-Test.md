@@ -70,6 +70,7 @@ Content Type: `application/json`
 | source | string | Identifies the requestor |
 
 # Response Definition
+Relevant for 200 HTTP responses   
 Content Type: `application/json`
 | Field Name | Type | Definition | 
 | --- | --- | --- |
@@ -79,3 +80,11 @@ Content Type: `application/json`
 | isDodgy | boolean. optional | Indicates if we indicated the call is likely dodgy. |
 | isTrusted | boolean. optional | Indicates if the customer trusts the call. |
 | preciseScore | float | Scores the call on the dodgyness scale. Positive floating point number to 3 decimal places. |
+
+## Failure Response Definition
+Relevant for all other HTTP responses  
+Content Type: `application/json`
+| Field Name | Type | Definition | 
+| --- | --- | --- |
+| requestId | string | Identifies the request to the service |
+| error | string | Reason for failure |
