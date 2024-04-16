@@ -7,14 +7,14 @@ We need a new API to retrieve the data from an API using API Key authentication 
 
 # What we expect from you
 * Spend no more than 3 hours on the test
-* We are not expecting you to go above and beyond to complete the test.
-  * If you do not finish, provide us with notes for any outstanding work you would have completed given more time.
+* We are not expecting you to go above and beyond to complete the test
+  * You will not be penalised for not finishing provided you include in your repository a statement of what you would have done and can substantiate that in the next stage of the interview
 * Use any preferred language(s) and framework(s) of your choice
   * Be comfortable so you can showcase the best of your abilities
 * Use a git repository
   * We ask that you make use of more than 1 commit
   * Send us a link to your private repository (add `@resilientplc/development` as a collaborator) or send a zipped-up copy of your whole local repository
-* The application should run and all tests should pass.
+* The application should run and all tests should pass
 * Provide a readme with details on how to build & run the service
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
   * Be sure to keep notes to help you remember
