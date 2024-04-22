@@ -27,7 +27,7 @@ We need a new API to retrieve the data from an API using API Key authentication 
 `HTTP POST`
 `API KEY AUTHENTICATION`  
 The endpoint should be available on port `9007` with the path `/{your-initials}/filtered-data`  
-Eg: `https://localhost:9007/aa/filtered-data`
+Eg: `http://localhost:9007/aa/filtered-data`
 
 ## Endpoint Authentication
 Expect an `X-API-KEY` header where the value is the requestor's (the customer) API key
