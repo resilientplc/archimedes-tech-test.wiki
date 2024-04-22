@@ -42,7 +42,7 @@ We will assume that a production version of your API would have a working authen
 Content Type: `application/json`
 | Field Name | Type | Definition | 
 | --- | --- | --- |
-| filter | string. optional. | Filter based on allowed filter types:[none, dodgy-calls] |
+| filter | string. optional. | Filter based on allowed filter types: [none, dodgy-calls] |
 | timezone | string. optional. | Desired timezone for the output time data. Timezone in RFC 822 format. |
 
 # Response Definition
