@@ -13,14 +13,14 @@ We need a new API to retrieve the data from an API using API Key authentication 
   * Be comfortable so you can showcase the best of your abilities
 * Use a git repository
   * We ask that you make use of more than 1 commit
-  * Send us a link to your private repository (add `@resilientplc/development` as a collaborator) or send a zipped-up copy of your whole local repository
+  * Send us a link to your private repository (add `recruitment.archimedes@resilientplc.com` as a collaborator) or send a zipped-up copy of your whole local repository. Both are helpful to get around any access issues.
 * The application should run and all tests should pass
 * Provide a readme with details on how to build & run the service
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
   * Be sure to keep notes to help you remember
 * Build an API that meets our customer's needs based on the provided specification
 * Feel free to ask any further clarification questions
-  * Email: <a href="mailto:archimedes@resilientplc.com" target="_blank">archimedes@resilientplc.com</a>
+  * Email: <a href="mailto:recruitment.archimedes@resilientplc.com" target="_blank">recruitment.archimedes@resilientplc.com</a>
 
 # Your API Specification
 # Desired endpoint
