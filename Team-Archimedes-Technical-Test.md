@@ -13,7 +13,7 @@ We need a new API to retrieve the data from an API using API Key authentication 
   * Be comfortable so you can showcase the best of your abilities
 * Use a git repository
   * We ask that you make use of more than 1 commit
-  * Send us a link to your private repository (add `rzakariudakis-resilient` as a collaborator) or send a zipped-up copy of your whole local repository. Both are helpful to get around any access issues.
+  * Send us a link to your private repository (add `rzakariudakis-resilient` as a collaborator) or send a zipped-up copy of your whole local repository. Providing both is helpful to get around any access issues.
 * The application should run and all tests should pass
 * Provide a readme with details on how to build & run the service
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
@@ -69,6 +69,7 @@ Returned as an array containing the following structure
 Provide an `X-API-KEY` header with the provided API key as the value
 
 # Request Definition
+Method: `POST`
 Content Type: `application/json`
 | Field Name | Type | Definition | 
 | --- | --- | --- |
