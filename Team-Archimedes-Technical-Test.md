@@ -23,8 +23,8 @@ We need you to build a new API to retrieve the data from the internal API using 
 * Feel free to ask any further clarification questions
   * Email: <a href="mailto:recruitment.archimedes@resilientplc.com" target="_blank">recruitment.archimedes@resilientplc.com</a>
 
-# Your API Specification
-# Desired endpoint
+# New API Specification
+# Filter data endpoint
 `HTTP POST`
 `API KEY AUTHENTICATION`  
 The endpoint should be available on port `9007` with the path `/{your-initials}/filtered-data`  
@@ -60,7 +60,7 @@ Returned as an array containing the following structure
 
 ***
 
-# Call Data API Specification
+# Internal Call Data API Specification
 > This represents an internal API to Smartnumbers.  
 > It provides customer call record data. Customers are authenticated and authorization is deteremined by their API key.  
 > https://archimedes-team-test.smartnumbers-dev.com/call/data  
