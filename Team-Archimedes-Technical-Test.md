@@ -3,7 +3,8 @@ Our Product team has identified a need among our customers.
 
 They are unable to filter the data set we provide them very easily. Additionally, they are not able to localise the data.
 
-We need a new API to retrieve the data from an API using API Key authentication and filter it based on the request. The data should be returned in the specified locale based on the request.
+# Requirements
+We need you to build a new API to retrieve the data from the internal API using API Key authentication. The response should be filtered based on the request API request. The data should be returned in the specified locale based on the request.
 
 # What we expect from you
 * Spend no more than 3 hours on the test
@@ -42,7 +43,7 @@ We will assume that a production version of your API would have a working authen
 Content Type: `application/json`
 | Field Name | Type | Definition | 
 | --- | --- | --- |
-| filter | string. optional. | Filter based on allowed filter types: [none, dodgy-calls] |
+| filter | string. optional. | Filter based on allowed filter types: [none, risky-calls] |
 | timezone | string. optional. | Desired timezone for the output time data. Timezone in RFC 822 format. |
 
 # Response Definition
@@ -53,9 +54,9 @@ Returned as an array containing the following structure
 | id | string | Identifies the call |
 | startTime | string | The time the call started. Timestamp in RFC 3339 format |
 | endTime | string | The time the call ended. Timestamp in RFC 3339 format. |
-| dodgy | boolean | Indicates if we indicated the call is likely dodgy. |
+| risky | boolean | Indicates if we indicated the call is likely risky. |
 | trusted | boolean | Indicates if the customer trusts the call. |
-| score | float | Scores the call on the dodgyness scale. Positive floating point number to 1 decimal place. |
+| score | float | Scores the call on the risk scale. Positive floating point number to 1 decimal place. |
 
 ***
 
@@ -84,9 +85,9 @@ Returned as an array containing the following structure
 | callId | string | Identifies the call |
 | startTimestamp | string | The time the call started. UTC timestamp in RFC 3339 format |
 | endTimestamp | string | The time the call ended. UTC timestamp in RFC 3339 format. |
-| isDodgy | boolean. optional | Indicates if we indicated the call is likely dodgy. |
+| isRisky | boolean. optional | Indicates if we indicated the call is likely risky. |
 | isTrusted | boolean. optional | Indicates if the customer trusts the call. |
-| preciseScore | float | Scores the call on the dodgyness scale. Positive floating point number to 3 decimal places. |
+| preciseScore | float | Scores the call on the risk scale. Positive floating point number to 3 decimal places. |
 
 ## Failure Response Definition
 Relevant for all other HTTP responses  
