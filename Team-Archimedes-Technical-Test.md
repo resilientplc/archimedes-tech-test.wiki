@@ -4,7 +4,7 @@ Our Product team has identified a need among our customers.
 They are unable to filter the data set we provide them very easily. Additionally, they are not able to localise the data.
 
 # Requirements
-We need you to build a new service which exposes an API endpoint to retrieve the data from an existing internal service using API Key authentication. The response should be filtered based on the API request. The data should be returned in the specified locale based on the request.
+We would like you to build a new service which exposes an API endpoint to retrieve the data from an existing internal service using API Key authentication. The response should be filtered based on the API request. The data should be returned in the specified locale based on the request.
 
 # What we expect from you
 * Spend no more than 3 hours on the test
@@ -19,11 +19,10 @@ We need you to build a new service which exposes an API endpoint to retrieve the
 * Provide a readme with details on how to build & run the service
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
   * Be sure to keep notes to help you remember
-* Build an API that meets our customer's needs based on the provided specification
 * Feel free to ask any further clarification questions
   * Email: <a href="mailto:recruitment.archimedes@resilientplc.com" target="_blank">recruitment.archimedes@resilientplc.com</a>
 
-# New API Specification
+# New Services API Specification
 # Filter data endpoint
 `HTTP POST`
 `API KEY AUTHENTICATION`  
@@ -33,7 +32,7 @@ Eg: `http://localhost:9007/aa/filtered-data`
 ## Endpoint Authentication
 Expect an `X-API-KEY` header where the value is the requestor's (the customer) API key
 
-We will assume that a production version of your API would have a working authentication layer. For time efficiency in this test, you do not need to verify the API key.  
+We will assume that a production version of your service would have a working authentication layer. For time efficiency in this test, you do not need to verify the API key.  
 
 ## Testing 
 * Use your initials (lowercase and no punctuation), the current year (4 digits) and current month (2 digits) as your API key.  
@@ -60,8 +59,8 @@ Returned as an array containing the following structure
 
 ***
 
-# Internal Call Data API Specification
-> This represents an internal API to Smartnumbers.  
+# Call Data Service
+> This represents the internal service owned by Smartnumbers.  
 > It provides customer call record data. Customers are authenticated and authorization is deteremined by their API key.  
 > https://archimedes-team-test.smartnumbers-dev.com/call/data  
 > You need to integrate according to this specification
@@ -69,14 +68,14 @@ Returned as an array containing the following structure
 ## Endpoint Authentication
 Provide an `X-API-KEY` header with the provided API key as the value
 
-# Request Definition
+# Get Call Data Request Definition
 Method: `POST`
 Content Type: `application/json`
 | Field Name | Type | Definition | 
 | --- | --- | --- |
 | source | string | Identifies the requestor |
 
-# Response Definition
+# Get Call Data Response Definition
 Relevant for 200 HTTP responses   
 Content Type: `application/json`  
 Returned as an array containing the following structure  
