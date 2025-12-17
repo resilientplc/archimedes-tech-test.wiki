@@ -4,7 +4,7 @@ Our Product team has identified a need among our customers.
 They are unable to filter the data set we provide them very easily. Additionally, they are not able to localise the data.
 
 # Requirements
-We need you to build a new service which exposes an API endpoint to retrieve the data from an existing internal API using API Key authentication. The response should be filtered based on the API request. The data should be returned in the specified locale based on the request.
+We need you to build a new service which exposes an API endpoint to retrieve the data from an existing internal service using API Key authentication. The response should be filtered based on the API request. The data should be returned in the specified locale based on the request.
 
 # What we expect from you
 * Spend no more than 3 hours on the test
