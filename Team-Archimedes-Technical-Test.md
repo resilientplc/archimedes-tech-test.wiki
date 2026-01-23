@@ -20,7 +20,7 @@ We would like you to build a new service which exposes an API endpoint to retrie
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
   * Be sure to keep notes to help you remember
 * Feel free to ask any further clarification questions
-  * Email: <a href="mailto:recruitment.archimedes@resilientplc.com" target="_blank">recruitment.archimedes@resilientplc.com</a>
+  * Email: <a href="mailto:f.rana@smartnumbers.com" target="_blank">f.rana@smartnumbers.com</a>
 
 # New Services API Specification
 # Filter data endpoint
