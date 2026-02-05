@@ -12,13 +12,14 @@ We would like you to build a new service which exposes an API endpoint to retrie
   * You will not be penalised for not finishing provided you include in your repository a statement of what you would have done and can substantiate that in the next stage of the interview
 * Use any preferred language(s) and framework(s) of your choice
   * Be comfortable so you can showcase the best of your abilities
-* Use a git repository
+* Use a git repository if possible
   * We ask that you make use of more than 1 commit
   * Send us a link to your private repository (add `frana-resilient` as a collaborator) or send a zipped-up copy of your whole local repository. Providing both is helpful to get around any access issues.
 * The application should run and all tests should pass
 * Provide a readme with details on how to build & run the service
 * You will be asked to talk us through your test and the choices you made when tackling it if you pass
   * Be sure to keep notes to help you remember
+* Reasonable use of AI is fine, however please clearly state where and in which capacity you used AI for your solution
 * Feel free to ask any further clarification questions
   * Email: <a href="mailto:f.rana@smartnumbers.com" target="_blank">f.rana@smartnumbers.com</a>
 
