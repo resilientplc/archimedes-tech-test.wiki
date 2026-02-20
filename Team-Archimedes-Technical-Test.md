@@ -7,7 +7,7 @@ They are unable to filter the data set we provide them very easily. Additionally
 We would like you to build a new service which exposes an API endpoint to retrieve the data from an existing internal service using API Key authentication. The response should be filtered based on the API request. The data should be returned in the specified locale based on the request.
 
 # What we expect from you
-* Spend no more than 6 hours on the test
+* Spend approximately 3-6 hours on the test
 * We are not expecting you to go above and beyond to complete the test
   * You will not be penalised for not finishing provided you include in your repository a statement of what you would have done and can substantiate that in the next stage of the interview
 * Use any preferred language(s) and framework(s) of your choice
